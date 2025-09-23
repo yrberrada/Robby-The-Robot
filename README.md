@@ -1,11 +1,11 @@
-# 🤖 Robby the Robot
+#  Robby the Robot
 
 Robby the Robot is an interactive project that simulates a robot navigating and making decisions in a grid-like environment.  
 It was built as part of my Computer Science coursework to explore **algorithms, state machines, and decision-making in AI environments**.
 
 ---
 
-## 🚀 Problem Statement
+##  Problem Statement
 Robots in real life need to **make decisions under constraints** such as limited energy, uncertain environments, and pathfinding.  
 
 The problem I set out to solve was:
@@ -14,7 +14,7 @@ The problem I set out to solve was:
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - **Python** (core implementation)
 - **Object-Oriented Programming (OOP)** to model robot and environment
 - **Algorithms** for decision-making and interaction
@@ -23,7 +23,7 @@ The problem I set out to solve was:
 
 ---
 
-## 💡 What Robby Does
+##  What Robby Does
 - Navigates a **2D grid world**
 - Picks up cans (representing resources or tasks)
 - Avoids illegal moves/wall collisions
@@ -32,7 +32,7 @@ The problem I set out to solve was:
 
 ---
 
-## ⚔️ Challenges Overcome
+##  Challenges Overcome
 - **Environment modeling** – designing a flexible grid system
 - **Decision logic** – balancing rules vs. adaptive strategies
 - **Performance issues** – initial runs were **very slow** when simulating many episodes.  
